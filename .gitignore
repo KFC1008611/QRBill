@@ -1,0 +1,44 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor config
+.vscode/
+.idea/
+.vs/
+*.iml
+
+# Dependencies
+node_modules/
+vendor/
+__pycache__/
+.gradle/
+
+# Build output
+dist/
+build/
+target/
+.externalNativeBuild
+.cxx
+/captures
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+local.properties
+
+# Temporary files
+*.tmp
+*.temp
+
+# Sensitive/Security
+*.key
+*.pem
+*.p12
+*.keystore
+*.jks
+secret.json
