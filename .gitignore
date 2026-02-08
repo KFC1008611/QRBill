@@ -21,6 +21,8 @@ target/
 .externalNativeBuild
 .cxx
 /captures
+app/release/
+*.apk
 
 # Logs
 *.log
